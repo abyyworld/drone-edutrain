@@ -2,7 +2,7 @@
   const $ = id => document.getElementById(id);
 
   // the 11 drones in one kit: ten for pupils, one for the trainer
-  const mark = '<svg aria-hidden="true"><use href="#belgi"/></svg>';
+  const mark = '<img src="img/dron-kichik.webp" width="240" height="120" alt="">';
   $('fleet').innerHTML = `<div>${mark.repeat(10)}</div>${mark}`;
 
   // phone menu

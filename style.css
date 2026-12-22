@@ -52,7 +52,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* header */
 .top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 68px; padding-inline: var(--side); background: var(--wall); }
 .brand { display: flex; align-items: center; gap: 11px; font: 800 22px var(--show); text-decoration: none; white-space: nowrap; }
-.brand svg { width: 42px; height: 42px; color: light-dark(var(--lapis), #fff); }
+.brand img { width: 52px; height: 52px; border-radius: 12px; }
 nav { display: flex; align-items: center; gap: 4px; font-size: 16px; }
 nav a { text-decoration: none; padding: 11px 13px; white-space: nowrap; }
 nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
@@ -152,10 +152,9 @@ nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .box { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px clamp(32px, 5vw, 80px); align-items: center; margin-top: 56px; padding: clamp(24px, 4vw, 56px); background: var(--night); color: #fff; border-radius: 28px; }
 .count h3 { font-size: clamp(28px, 3vw, 42px); }
 .fleet, .count p { display: grid; grid-template-columns: 5fr 2fr; gap: 0 clamp(14px, 2.4vw, 34px); }
-.fleet { margin: 28px 0 14px; align-items: center; }
-.fleet div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
-.fleet svg { width: 100%; aspect-ratio: 1; color: #fff; display: block; }
-.fleet > svg { color: var(--turq); }
+.fleet { margin: 28px 0 18px; padding: 22px 18px; background: var(--glaze); border-radius: 14px; align-items: center; }
+.fleet div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px 8px; }
+.fleet img { width: 100%; }
 .count p { font: 700 20px var(--show); }
 .box li { padding: 13px 0; color: #c9d6f0; }
 .box li + li { border-top: 1px solid #ffffff33; }
@@ -231,7 +230,7 @@ form .main:hover { background: var(--night); }
 #holat:empty { display: none; }
 
 footer { display: flex; align-items: center; gap: 24px 40px; background: var(--night); color: #d5e0f5; padding: 40px var(--side); font-size: 15px; }
-footer img { flex: none; }
+footer img { flex: none; width: 104px; border-radius: 16px; }
 footer p { max-width: 64em; }
 footer :focus-visible { outline-color: #fff; }
 
