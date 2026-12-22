@@ -8,3 +8,5 @@ The design idea: the training drone's guard ring has four lobes when seen from a
 - The mark in the header and the round patch in the footer are proposals, not the company's current logo (`img/logo.webp`).
 - The pupils and teacher in the classroom pictures are AI-generated.
 - The contact form sends nothing yet and says so.
+
+When `style.css` or `site.js` changes, raise the `?v=` number in `index.html` so returning visitors do not get a saved old copy.
