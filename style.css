@@ -20,7 +20,7 @@
 
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.6 "Plus Jakarta Sans", system-ui, sans-serif; overflow-x: clip; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.6 "Plus Jakarta Sans", system-ui, sans-serif; overflow-x: clip; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, p, dl, dd, ul, ol, blockquote { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
@@ -40,15 +40,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .btn:active { transform: scale(.97); }
 .main, .mirror, a.glass { overflow: hidden; isolation: isolate; }
 .main::before, .mirror::before, a.glass::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(110px 70px at var(--x, 24%) var(--y, 0%), #ffffff8c, transparent 72%); }
-.main { background: var(--blue); color: #fff; box-shadow: inset 0 1px 0 #ffffff80, inset 0 -1px 0 #0a2a9c80; }
-.main::before { opacity: .38; }
-.main:hover { background: #1f4fe6; }
+.main { background: #2150ee; color: #fff; box-shadow: inset 0 1px 0 #ffffff80, inset 0 -1px 0 #0a2a9c80; }
+.main::before { opacity: .38; background: radial-gradient(110px 40px at var(--x, 24%) var(--y, 0%), #ffffff80, transparent 60%); }
+.main:hover { background: #1a45d6; }
 .quiet { box-shadow: inset 0 0 0 1.5px var(--rule); }
 .quiet:hover { background: var(--band); }
 .mirror { color: #0b1a5e; background: linear-gradient(178deg, #ffffff 0 46%, #d3e0ff 52%, #f3f7ff); box-shadow: inset 0 0 0 1px #ffffff, 0 12px 30px #00072e47; }
 .mirror::before { background: radial-gradient(90px 60px at var(--x, 24%) var(--y, 0%), #ffffff, transparent 75%); }
 .glass { color: #fff; background: linear-gradient(140deg, #ffffff40, #ffffff14 42%, #ffffff0d 60%, #ffffff2b); -webkit-backdrop-filter: blur(9px) saturate(1.7); backdrop-filter: blur(9px) saturate(1.7); box-shadow: inset 0 1px 0 #ffffffa6, inset 1px 0 0 #ffffff38, inset 0 0 0 1px #ffffff2e, inset 0 -10px 18px #ffffff12, 0 12px 30px #00072e3d; }
-a.glass:hover { background-color: #ffffff1f; }
+a.glass { background-color: #0b2380a6; }
+a.glass::before { background: radial-gradient(120px 34px at var(--x, 24%) var(--y, 0%), #ffffff80, transparent 70%); }
+a.glass:hover { background-color: #0b238080; }
 
 /* header: glass over the first screen, solid once you scroll */
 .top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 68px; margin-bottom: -68px; padding-inline: var(--side); color: #fff; }
@@ -69,7 +71,7 @@ nav a:hover { text-decoration: underline; }
 
 /* first screen: the real drone, lit from behind */
 .hero { position: relative; display: grid; grid-template-columns: minmax(0, 41fr) minmax(0, 59fr); align-items: center; gap: 24px; min-height: clamp(540px, 80svh, 780px); padding: 88px calc(var(--side) * .45) 72px var(--side); color: #fff; overflow: clip;
-  background: radial-gradient(46% 62% at 71% 47%, #cfdeff 0, #8fb0ff 26%, #4574f5 52%, transparent 100%), linear-gradient(105deg, #0a1c6b, #1a3fc4 60%, #1636ab); }
+  background: radial-gradient(42% 62% at 72% 47%, #cfdeff 0, #8fb0ff 26%, #4574f5 52%, transparent 100%), linear-gradient(105deg, #0a1c6b, #1a3fc4 60%, #1636ab); }
 .say { position: relative; z-index: 2; }
 .hero .say p { margin-top: 20px; font-size: 18px; color: #dfe8ff; max-width: 29em; }
 .acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
