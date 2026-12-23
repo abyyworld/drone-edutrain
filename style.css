@@ -81,7 +81,7 @@ section { padding: var(--gap) var(--side); }
 .four img, .four .pic { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--round); }
 .four .pic { display: grid; place-items: center; padding: 8%; background: light-dark(#ffffff, #dfe8ff); }
 .four .pic img { aspect-ratio: auto; border-radius: 0; }
-.four .qiz { object-position: 50% 62%; }
+.four .qiz { object-position: 100% 50%; }
 .four h3 { margin: 20px 0 8px; }
 .four p { color: var(--soft); font-size: 16px; }
 ol.four { counter-reset: q; }
