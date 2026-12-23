@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <a class="skip" href="#asosiy">Asosiy tarkibga o‘tish</a>
@@ -44,7 +44,13 @@
       <a class="btn quiet" href="#aloqa">Biz bilan bog‘laning</a>
     </div>
   </div>
-  <img src="img/hero.webp" width="1536" height="1024" fetchpriority="high" alt="Sinfda dron ustida ishlayotgan o‘quvchilar (illyustrativ rasm)">
+  <div class="film">
+    <video id="film" poster="img/video-kadr.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="Dron darsi: o‘qituvchi tushuntiradi, o‘quvchilar dron yig‘adi va Scratch’da dasturlaydi (illyustrativ video)">
+      <source src="video/dars-kichik.mp4" type="video/mp4" media="(max-width: 700px)">
+      <source src="video/dars.mp4" type="video/mp4">
+    </video>
+    <button id="pauza" type="button" hidden aria-label="Videoni to‘xtatish"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M8 5v14M16 5v14"/><path class="o" d="M7 4l13 8-13 8z"/></svg></button>
+  </div>
 </section>
 
 <section class="band" id="muammo-va-yechim">
@@ -109,7 +115,7 @@
     <li><img src="img/qurish.webp" width="750" height="490" loading="lazy" alt="Dronni yig‘ish jarayoni"><h3>Qurish</h3><p>Dron qismlarini o‘rganish va yig‘ish. Har bir komponent vazifasini tushunish.</p></li>
     <li><img class="qiz" src="img/scratch-qiz.webp" width="1200" height="1200" loading="lazy" alt="Noutbukda Scratch bloklari bilan dron dasturini yozayotgan o‘quvchi qiz (illyustrativ rasm)"><h3>Dasturlash</h3><p>Scratch orqali boshlang‘ich dasturlash. Keyin Python bilan chuqurroq imkoniyatlar.</p></li>
     <li><img src="img/uchirish.webp" width="750" height="493" loading="lazy" alt="Havoda uchayotgan dron"><h3>Uchirish</h3><p>Real dronni boshqarish, turli ssenariylar va xavfsiz muhitda parvoz qilish.</p></li>
-    <li><img src="img/loyiha.webp" width="1000" height="668" loading="lazy" alt="Dron yig‘ayotgan ikki o‘quvchi (illyustrativ rasm)"><h3>Loyiha yaratish</h3><p>Olingan bilimlar asosida real loyihalar yaratish va tanlovlarda ishtirok etish.</p></li>
+    <li><img src="img/hero.webp" width="1536" height="1024" loading="lazy" alt="Sinfda dron ustida birga ishlayotgan to‘rt o‘quvchi (illyustrativ rasm)"><h3>Loyiha yaratish</h3><p>Olingan bilimlar asosida real loyihalar yaratish va tanlovlarda ishtirok etish.</p></li>
   </ol>
   <div class="result">
     <h3>Nazariyadan amaliyotgacha, haqiqiy ko‘nikmalar</h3>
@@ -299,9 +305,9 @@
     <p>© 2026 Drone EduTrain. Barcha huquqlar himoyalangan.</p>
     <p><span>Maxfiylik siyosati</span><span>Foydalanish shartlari</span></p>
   </div>
-  <p class="note">Bu yangi sayt uchun dizayn taklifi. Amaldagi sayt: <a href="https://drone-edutrain.uz/" target="_blank" rel="noopener">drone-edutrain.uz</a>. Sinf rasmlaridagi o‘quvchilar va o‘qituvchi sun’iy intellekt yordamida yaratilgan. Noutbuk ekranida: <a href="https://scratch.mit.edu/" target="_blank" rel="noopener">Scratch</a> muharriri.</p>
+  <p class="note">Bu yangi sayt uchun dizayn taklifi. Amaldagi sayt: <a href="https://drone-edutrain.uz/" target="_blank" rel="noopener">drone-edutrain.uz</a>. Video hamda sinf rasmlaridagi o‘quvchilar va o‘qituvchi sun’iy intellekt yordamida yaratilgan. Noutbuk ekranida: <a href="https://scratch.mit.edu/" target="_blank" rel="noopener">Scratch</a> muharriri.</p>
 </footer>
 
-<script src="site.js?v=9"></script>
+<script src="site.js?v=10"></script>
 </body>
 </html>

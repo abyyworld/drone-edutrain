@@ -16,6 +16,19 @@
   sys.addEventListener('change', paint);
   paint();
 
+  // the film at the top: silent, and still for people who ask for less motion
+  const film = $('film'), pauza = $('pauza');
+  const show = () => {
+    pauza.classList.toggle('off', film.paused);
+    pauza.setAttribute('aria-label', film.paused ? 'Videoni boshlash' : 'Videoni to‘xtatish');
+  };
+  film.addEventListener('play', show);
+  film.addEventListener('pause', show);
+  pauza.addEventListener('click', () => film.paused ? film.play().catch(() => {}) : film.pause());
+  pauza.hidden = false;
+  show();
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) film.play().catch(() => {});
+
   // phone menu
   const btn = $('menyu'), nav = $('nav');
   const setMenu = open => {
