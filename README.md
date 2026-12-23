@@ -4,6 +4,7 @@ A proposed one-page site in Uzbek. Plain HTML, CSS and JavaScript, no build step
 
 - The company name and logo (`img/logo.webp`) stay as they are.
 - The pupils and teacher in the classroom pictures and in the video (`video/`) are AI-generated.
+- The video has no speech. It starts muted; the Musiqa button turns on the music: "Corporate company introduction video" by Bertsz, CC0, https://freesound.org/people/Bertsz/sounds/524308/
 - Facts, numbers, drone and Earth pictures come from the live site. The section order is new: offer, proof, pack, calculator, lesson, Earth, team, questions, news, contact.
 - Line icons are from Lucide and Feather (ISC and MIT licences).
 - The privacy and terms pages do not exist yet, so the footer shows them as plain text.

@@ -16,7 +16,7 @@
   sys.addEventListener('change', paint);
   paint();
 
-  // the film at the top: silent, and still for people who ask for less motion
+  // the lesson film: starts silent, and stays still for people who ask for less motion
   const film = $('film'), pauza = $('pauza');
   const show = () => {
     pauza.classList.toggle('off', film.paused);
@@ -32,6 +32,18 @@
     stopped = !film.paused;
     if (stopped) film.pause(); else film.play().catch(() => {});
   });
+  // music is off until the visitor turns it on: browsers block sound on their own
+  const ovoz = $('ovoz');
+  const sound = () => {
+    ovoz.classList.toggle('off', film.muted);
+    ovoz.setAttribute('aria-label', film.muted ? 'Musiqani yoqish' : 'Musiqani o‘chirish');
+  };
+  ovoz.hidden = false;
+  ovoz.addEventListener('click', () => {
+    film.muted = !film.muted;
+    if (!film.muted && film.paused) { stopped = false; film.play().catch(() => {}); }
+  });
+  film.addEventListener('volumechange', sound);
   new IntersectionObserver(([e]) => {
     if (e.isIntersecting && !stopped) film.play().catch(() => {});
     else if (!e.isIntersecting) film.pause();
