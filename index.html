@@ -2,7 +2,7 @@
 <html lang="uz">
 <head>
 <meta charset="utf-8">
-<title>Drone EduTrain: O‘zbekistonda birinchi xavfsiz dron ta’limi ekotizimi</title>
+<title>Drone EduTrain: maktab, texnikum va universitetlar uchun dron darslari</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="description" content="Maktablar, texnikumlar va universitetlar uchun dron ta’limi paketi: uskuna, o‘quv dasturi, o‘qituvchi tayyorlash va texnik xizmat.">
@@ -11,24 +11,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 <a class="skip" href="#asosiy">Asosiy tarkibga o‘tish</a>
 
-<header class="top">
+<header class="top" id="top">
   <a class="brand" href="#hero"><img src="img/logo.webp" width="160" height="160" alt="">Drone EduTrain</a>
   <nav id="nav" aria-label="Asosiy menyu">
     <a href="#paketlar">Paket</a>
-    <a href="#nima-uchun-biz">Nima uchun biz</a>
-    <a href="#bozor">Bozor</a>
-    <a href="#asoschi">Asoschi</a>
-    <a href="#hamkorlar">Hamkorlar</a>
-    <a href="#aloqa">Aloqa</a>
+    <a href="#hisob">Hisoblash</a>
+    <a href="#dars">Dars jarayoni</a>
+    <a href="#jamoa">Jamoa</a>
+    <a href="#savollar">Savollar</a>
   </nav>
   <div class="tools">
     <button class="theme" id="mavzu" type="button" aria-label="Qorong‘i mavzuga o‘tish"><svg class="ic m" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><svg class="ic s" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-    <a class="btn main cta" href="#aloqa">Biz bilan bog‘laning</a>
+    <a class="btn main cta" href="#aloqa">Taklif olish</a>
     <button class="menu" id="menyu" type="button" aria-expanded="false" aria-controls="nav">Menyu</button>
   </div>
 </header>
@@ -36,196 +35,140 @@
 <main id="asosiy">
 
 <section class="hero" id="hero">
-  <div>
-    <h1>O‘zbekistonda birinchi <em>xavfsiz dron ta’limi</em> ekotizimi</h1>
-    <p>Drone EduTrain maktablar, texnikumlar va universitetlarga O‘zbekiston UAV qonunchiligiga mos, integratsiyalashgan Classroom Pack taqdim etadi.</p>
+  <div class="say">
+    <h1>Maktabingizda dron darslarini boshlang</h1>
+    <p>Dronlar, dars rejalari, o‘qituvchi tayyorlash va texnik xizmat bitta paketda. Maktab, texnikum va universitetlar uchun, O‘zbekiston UAV qonunchiligiga mos.</p>
     <div class="acts">
-      <a class="btn main" href="#paketlar">Paketlarni ko‘rish</a>
-      <a class="btn quiet" href="#aloqa">Biz bilan bog‘laning</a>
+      <a class="btn mirror" href="#aloqa">Narx va taklif olish</a>
+      <a class="btn glass" href="#hisob">Paketni hisoblash</a>
     </div>
   </div>
-  <div class="film">
-    <video id="film" poster="img/video-kadr.webp?v=11" width="1280" height="720" muted loop playsinline preload="none" aria-label="Dron darsi: o‘qituvchi tushuntiradi, o‘quvchilar dron yig‘adi va Scratch’da dasturlaydi (illyustrativ video)">
-      <source src="video/dars-kichik.mp4?v=11" type="video/mp4" media="(max-width: 700px)">
-      <source src="video/dars.mp4?v=11" type="video/mp4">
-    </video>
-    <button id="pauza" type="button" hidden aria-label="Videoni to‘xtatish"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M8 5v14M16 5v14"/><path class="o" d="M7 4l13 8-13 8z"/></svg></button>
+  <div class="ship">
+    <img src="img/dron-katta.webp" srcset="img/dron-orta.webp 900w, img/dron-katta.webp 1757w" sizes="(max-width: 900px) 100vw, 58vw" width="1757" height="722" fetchpriority="high" alt="Coding Drone DIY o‘quv droni: ko‘k himoya halqalari, oq korpus">
+    <dl class="glass facts">
+      <div><dt>Og‘irligi</dt><dd>85 g</dd></div>
+      <div><dt>Parvoz vaqti</dt><dd>~6 daqiqa</dd></div>
+      <div><dt>O‘lchami</dt><dd>162 × 162 mm</dd></div>
+    </dl>
   </div>
 </section>
 
-<section class="band" id="muammo-va-yechim">
-  <div class="head">
-    <h2>Dronni o‘rganish <em>uchirishdan ko‘proq</em></h2>
-    <p>Dron ta’limi faqat uchirish emas. Bu texnologiya, muhandislik, dasturlash va real hayotdagi muammolarni yechish ko‘nikmalarini rivojlantirishdir. Drone EduTrain barcha jarayonni bitta paketda taqdim etadi.</p>
-  </div>
-  <ul class="four">
-    <li><div class="pic"><img src="img/dron-kichik.webp" width="440" height="220" loading="lazy" alt="Coding Drone DIY o‘quv droni"></div><h3>Xavfsiz uskuna</h3><p>Talabalar uchun maxsus ishlab chiqarilgan, xavfsiz va ishonchli dronlar.</p></li>
-    <li><img src="img/scratch-bola.webp" width="1300" height="868" loading="lazy" alt="Noutbukda blokli dasturlash bilan shug‘ullanayotgan o‘quvchi (illyustrativ rasm)"><h3>Tayyor o‘quv dasturi</h3><p>Bosqichma-bosqich dars rejalari va amaliy mashg‘ulotlar.</p></li>
-    <li><img src="img/dars.webp?v=11" width="1240" height="780" loading="lazy" alt="O‘quvchilarga dronni tushuntirayotgan o‘qituvchi (illyustrativ rasm)"><h3>O‘qituvchi tayyorlash</h3><p>Trenerlar uchun TOT dasturi va sertifikatlash.</p></li>
-    <li><img src="img/servis.webp" width="960" height="640" loading="lazy" alt="Dronni ta’mirlash jarayoni"><h3>Texnik xizmat</h3><p>Uskunani muntazam ta’mirlash va doimiy qo‘llab-quvvatlash.</p></li>
+<section class="proof" aria-label="Natijalar va hamkorlar">
+  <dl>
+    <div><dd>250+</dd><dt>o‘quvchi</dt></div>
+    <div><dd>10+</dd><dt>hamkor ta’lim muassasasi</dt></div>
+    <div><dd>5 yil+</dd><dt>tajriba</dt></div>
+  </dl>
+  <ul>
+    <li><img src="img/k-robot.webp" width="640" height="214" alt="K-Robot, Janubiy Koreya"></li>
+    <li><img src="img/turin.webp" width="640" height="181" alt="Toshkent shahridagi Turin Politexnika Universiteti"></li>
   </ul>
 </section>
 
 <section id="paketlar">
-  <div class="kit">
-    <div>
-      <h2>Coding Drone DIY <em>Koreyada ishlab chiqarilgan, sinovdan o‘tgan</em></h2>
-      <p>Janubiy Koreyadagi K-Robot kompaniyasi tomonidan ishlab chiqarilgan Coding Drone DIY har bir talaba quradigan, dasturlaydigan va uchiradigan yagona uskuna.</p>
-      <ul class="plus">
-        <li><b>Xavfsiz</b>Ta’lim muhiti uchun mos</li>
-        <li><b>Amaliy</b>Talabalar o‘zlari quradi va uchiradi</li>
-        <li><b>Real ko‘nikmalar</b>Nazariya emas, amaliy tajriba</li>
-      </ul>
-    </div>
-    <img src="img/dron.webp" width="1200" height="600" loading="lazy" alt="Coding Drone DIY o‘quv droni: ko‘k himoya halqalari, oq korpus">
-  </div>
-  <dl class="spec">
-    <div><dd>85 g</dd><dt>Og‘irligi</dt></div>
-    <div><dd>~6 daqiqa</dd><dt>Parvoz vaqti</dt></div>
-    <div><dd>162 × 162 mm</dd><dt>O‘lchami</dt></div>
-    <div><dd>3.7V 1000mAh LiPo</dd><dt>Batareya</dt></div>
-    <div><dd>Optik oqim, lazer</dd><dt>Sensorlar</dt></div>
-    <div><dd>11 dona</dd><dt>Paket formati (10 talaba + 1 trener)</dt></div>
-  </dl>
-  <div class="box">
-    <h3>Paket tarkibi</h3>
-    <ul>
-      <li><b>Dron ta’limi va trening</b>Amaliy mashg‘ulotlar va dars rejalari</li>
-      <li><b>Dron dasturlash</b>Scratch va Python asosida</li>
-      <li><b>Dron boshqaruvi (pilotlik)</b>Real parvoz ko‘nikmalari</li>
-      <li><b>Xavfsizlik va qonunchilikka muvofiqlik</b>O‘zbekiston UAV qonunchiligiga to‘liq mos</li>
-      <li><b>Texnik xizmat</b>Doimiy konsultatsiya va servis</li>
-    </ul>
-    <a class="btn main" href="#aloqa">Paket haqida so‘rash</a>
-  </div>
-</section>
-
-<section class="band" id="oquv-jarayoni">
-  <div class="head">
-    <div>
-      <h2>Scratch’dan Python’gacha <em>real uchadigan kod</em></h2>
-      <p>Talabalar bosqichma-bosqich dron qurish, dasturlash va uchirish jarayonida real muhandislik ko‘nikmalarini egallaydi.</p>
-    </div>
-    <dl class="nums two">
-      <div><dd>250+</dd><dt>Faol o‘quvchilar</dt></div>
-      <div><dd>95%</dd><dt>Amaliy ko‘nikma</dt></div>
-    </dl>
-  </div>
-  <ol class="four">
-    <li><img src="img/qurish.webp" width="750" height="490" loading="lazy" alt="Dronni yig‘ish jarayoni"><h3>Qurish</h3><p>Dron qismlarini o‘rganish va yig‘ish. Har bir komponent vazifasini tushunish.</p></li>
-    <li><img class="qiz" src="img/scratch-qiz.webp?v=11" width="1248" height="832" loading="lazy" alt="Noutbukda Scratch bloklari bilan dron dasturini yozayotgan o‘quvchi qiz (illyustrativ rasm)"><h3>Dasturlash</h3><p>Scratch orqali boshlang‘ich dasturlash. Keyin Python bilan chuqurroq imkoniyatlar.</p></li>
-    <li><img src="img/uchirish.webp" width="750" height="493" loading="lazy" alt="Havoda uchayotgan dron"><h3>Uchirish</h3><p>Real dronni boshqarish, turli ssenariylar va xavfsiz muhitda parvoz qilish.</p></li>
-    <li><img src="img/hero.webp" width="1536" height="1024" loading="lazy" alt="Sinfda dron ustida birga ishlayotgan to‘rt o‘quvchi (illyustrativ rasm)"><h3>Loyiha yaratish</h3><p>Olingan bilimlar asosida real loyihalar yaratish va tanlovlarda ishtirok etish.</p></li>
-  </ol>
-  <div class="result">
-    <h3>Nazariyadan amaliyotgacha, haqiqiy ko‘nikmalar</h3>
-    <p>Dron ta’limi o‘quvchilarni kelajakdagi muhandislik, texnologiya va innovatsiyalar uchun tayyorlaydi.</p>
-  </div>
-</section>
-
-<section id="bozor">
-  <div class="head">
-    <h2>O‘zbekistonda ~13 000 ta ta’lim muassasasi: <em>ulkan bozor imkoniyati</em></h2>
-    <p>Maktablar, texnikumlar, universitetlar va STEM markazlari, barchasi kelajak texnologiyalariga tayyor. Drone EduTrain ushbu ta’lim muassasalarining 1 foiziga yetib borish ham 1 430 dona Classroom Pack demakdir.</p>
-  </div>
-  <div class="market">
-    <dl class="nums">
-      <div><dd>~10 000</dd><dt>Maktablar</dt></div>
-      <div><dd>~2 000</dd><dt>STEM markazlari</dt></div>
-      <div><dd>600</dd><dt>Texnikumlar</dt></div>
-      <div><dd>210</dd><dt>Universitetlar</dt></div>
-    </dl>
-    <div class="map" role="img" aria-label="O‘zbekiston xaritasi: Nukusdan Andijongacha 13 ta hudud, Toshkent ajratib ko‘rsatilgan">
-      <i></i><ul aria-hidden="true"><li class="b" style="left:22.7%;top:25.6%"><span>Nukus</span></li><li class="b" style="left:28.5%;top:50%"><span>Urganch</span></li><li class="t" style="left:49.7%;top:42.1%"><span>Navoiy</span></li><li class="b" style="left:46.1%;top:65.9%"><span>Buxoro</span></li><li class="l" style="left:60.1%;top:68.1%"><span>Samarqand</span></li><li class="l" style="left:58.9%;top:79.2%"><span>Qarshi</span></li><li class="r" style="left:65.3%;top:87.8%"><span>Surxondaryo</span></li><li class="t" style="left:65.8%;top:61%"><span>Jizzax</span></li><li class="b" style="left:72.6%;top:61.3%"><span>Sirdaryo</span></li><li class="t poytaxt" style="left:77.7%;top:53.3%"><span>Toshkent</span></li><li class="t" style="left:85.6%;top:56.4%"><span>Namangan</span></li><li class="r" style="left:91.3%;top:57.3%"><span>Andijon</span></li><li class="b" style="left:86.8%;top:61%"><span>Farg‘ona</span></li></ul>
-    </div>
-    <div class="total">
-      <b>~13 000</b><span>Jami ta’lim muassasalari</span>
-      <b>1% = 130</b><span>Hattoki ularning 1 foizi ham 1 430 dona Classroom Pack demakdir.</span>
-    </div>
-  </div>
-  <div class="vision">
-    <h3>O‘zbekiston yoshlari uchun yangi texnologik imkoniyatlar</h3>
-    <p>Dron ta’limi nafaqat bugungi ta’lim sifatini oshiradi, balki kelajak kasblariga yo‘l ochadi.</p>
-    <ul>
-      <li>Yangi avlod uchun yangi ko‘nikmalar</li>
-      <li>Amaliy, innovatsion ta’lim tizimi</li>
-      <li>O‘zbekiston uchun texnologik taraqqiyot</li>
-    </ul>
-  </div>
-</section>
-
-<section class="band" id="nima-uchun-biz">
-  <div class="head">
-    <h2>Ko‘proq imkoniyatlar, <em>yorqin kelajak</em></h2>
-    <p>Dron ta’limi bilan o‘quvchilar real ko‘nikmalar, zamonaviy bilim va katta imkoniyatlarga ega bo‘ladi.</p>
-  </div>
-  <ul class="why">
-    <li><h3>Amaliy ko‘nikmalar</h3><p>Nazariyadan ko‘ra amaliyot.</p></li>
-    <li><h3>Dasturlash ko‘nikmalari</h3><p>Scratch’dan Python’gacha.</p></li>
-    <li><h3>STEM rivojlanish</h3><p>Fan, texnologiya va innovatsiya.</p></li>
-    <li><h3>Jamoaviy ish</h3><p>Loyihalarda birgalikda o‘sish.</p></li>
-    <li><h3>Yangi imkoniyatlar</h3><p>Tanlovlar, sertifikatlar va karyera.</p></li>
-    <li><h3>Xavfsiz ta’lim</h3><p>Standartlar asosida va nazorat bilan.</p></li>
+  <h2>Darsni boshlash uchun kerakli hamma narsa</h2>
+  <ul class="four">
+    <li><div class="pic"><img src="img/dron-kichik.webp" width="440" height="220" loading="lazy" alt="Coding Drone DIY o‘quv droni"></div><h3>11 ta o‘quv droni</h3><p>10 talaba va 1 trener uchun. Janubiy Koreyadagi K-Robot ishlab chiqargan, sinovdan o‘tgan.</p></li>
+    <li><img src="img/scratch-bola.webp" width="1300" height="868" loading="lazy" alt="Noutbukda blokli dasturlash bilan shug‘ullanayotgan o‘quvchi (illyustrativ rasm)"><h3>Tayyor o‘quv dasturi</h3><p>Bosqichma-bosqich dars rejalari va amaliy mashg‘ulotlar. Scratch’dan Python’gacha.</p></li>
+    <li><img src="img/dars.webp?v=21" width="1240" height="780" loading="lazy" alt="O‘quvchilarga dronni tushuntirayotgan o‘qituvchi (illyustrativ rasm)"><h3>O‘qituvchi tayyorlash</h3><p>Trenerlar uchun TOT dasturi va sertifikatlash.</p></li>
+    <li><img src="img/servis.webp" width="960" height="640" loading="lazy" alt="Dronni ta’mirlash jarayoni"><h3>Texnik xizmat</h3><p>Uskunani muntazam ta’mirlash, konsultatsiya va doimiy qo‘llab-quvvatlash.</p></li>
   </ul>
-  <div class="call">
-    <div><h3>Bugungi bilim, ertangi imkoniyat</h3><p>Dron ta’limi bilan birinchi qadamni bugun qo‘ying.</p></div>
-    <a class="btn main" href="#aloqa">Biz bilan bog‘laning</a>
-  </div>
 </section>
 
-<section id="asoschi">
-  <div class="head">
-    <h2>Kelajak avlodi uchun <em>texnologik ta’lim</em></h2>
-    <p>Bizning maqsadimiz har bir maktabda texnologiyadan ilhom oladigan, muammolarni yechishga intiladigan, kelajakni yaratuvchi yoshlarni ko‘paytirish.</p>
-  </div>
-  <div class="founder">
-    <img src="img/mirzobek.webp" width="1200" height="676" loading="lazy" alt="Mirzobek Malikov, Drone EduTrain asoschisi va direktori">
+<section class="tight" id="hisob">
+  <div class="calc">
     <div>
-      <h3>Mirzobek Malikov</h3>
-      <p class="role">Drone EduTrain asoschisi va direktori</p>
-      <p>Mirzobek Malikov O‘zbekiston sinflariga tizimli, xavfsiz va amaliy dron ta’limini olib kirish uchun Drone EduTrain’ga asos soldi. U mamlakatda hali mavjud bo‘lmagan uskuna, o‘quv dasturi va o‘qituvchilarni tayyorlash dasturini yaratdi.</p>
-      <ul>
-        <li>Dron muhandisi: UAV boshqaruv tizimlari, tadqiqot va ishlanmalar</li>
-        <li>TTPU, mexanika va aerokosmik muhandislik kafedrasi o‘qituvchisi</li>
-        <li>Janubiy Koreyada 5 yil dron tadqiqotchisi</li>
-      </ul>
-      <blockquote>Dronlar faqat o‘yinchoq emas, bu yoshlar uchun yangi imkoniyatlar, yangi kasblar va yorqin kelajakdir.</blockquote>
+      <h2>Sizga nechta paket kerak?</h2>
+      <label for="soni">Bir vaqtda nechta o‘quvchi dars oladi?</label>
+      <div class="pick"><input id="soni" type="range" min="10" max="100" step="5" value="30"><output id="soni-ko" for="soni">30</output></div>
+      <p class="sum"><b id="paket">3 ta paket</b><span id="tafsil">33 ta dron: 30 tasi o‘quvchilarga, 3 tasi trenerlarga</span></p>
+      <a class="btn main" id="sorash" href="#aloqa">Shu hisob bilan taklif olish</a>
     </div>
+    <div class="fleet" id="fleet" aria-hidden="true"></div>
   </div>
-  <dl class="nums row">
-    <div><dd>250+</dd><dt>O‘quvchilar</dt></div>
-    <div><dd>10+</dd><dt>Hamkor ta’lim muassasalari</dt></div>
-    <div><dd>5 yil+</dd><dt>Tajriba</dt></div>
-    <div><dd>1 maqsad</dd><dt>Yoshlar uchun yangi imkoniyatlar</dt></div>
-  </dl>
 </section>
 
-<section class="band" id="hamkorlar">
-  <div class="head">
-    <h2>Texnologiya va ta’lim <em>hamkorlari</em></h2>
-    <p>Xalqaro tajriba va mahalliy imkoniyatlar birgalikda, O‘zbekiston ta’limi uchun.</p>
+<section class="band" id="dars">
+  <h2>Birinchi darsdan haqiqiy parvozgacha</h2>
+  <div class="lesson">
+  <div class="film">
+    <video id="film" poster="img/video-kadr.webp?v=21" width="1280" height="720" muted loop playsinline preload="none" aria-label="Dron darsi: o‘qituvchi tushuntiradi, o‘quvchi Scratch’da dasturlaydi (illyustrativ video)">
+      <source src="video/dars-kichik.mp4?v=21" type="video/mp4" media="(max-width: 700px)">
+      <source src="video/dars.mp4?v=21" type="video/mp4">
+    </video>
+    <button id="pauza" type="button" hidden aria-label="Videoni to‘xtatish"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M8 5v14M16 5v14"/><path class="o" d="M7 4l13 8-13 8z"/></svg></button>
   </div>
-  <div class="duo">
+    <ol>
+      <li><h3>Qurish</h3><p>Dron qismlarini o‘rganish va yig‘ish.</p></li>
+      <li><h3>Dasturlash</h3><p>Avval Scratch, keyin Python.</p></li>
+      <li><h3>Uchirish</h3><p>Real dronni xavfsiz muhitda boshqarish.</p></li>
+      <li><h3>Loyiha yaratish</h3><p>Real loyihalar va tanlovlarda ishtirok etish.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="earth" id="kelajak">
+  <div>
+    <h2>O‘zbekiston yoshlari uchun yangi texnologik imkoniyatlar</h2>
+    <p>Dron ta’limi nafaqat bugungi ta’lim sifatini oshiradi, balki kelajak kasblariga yo‘l ochadi.</p>
+  </div>
+  <ul>
+    <li class="glass">Yangi avlod uchun yangi ko‘nikmalar</li>
+    <li class="glass">Amaliy, innovatsion ta’lim tizimi</li>
+    <li class="glass">O‘zbekiston uchun texnologik taraqqiyot</li>
+  </ul>
+</section>
+
+<section id="jamoa">
+  <h2>Siz bilan ishlaydigan odamlar</h2>
+  <div class="team">
     <article>
-      <div class="logo"><img src="img/k-robot.webp" width="640" height="214" loading="lazy" alt=""></div>
-      <p class="role">Texnologiya hamkori</p>
-      <h3>K-Robot Co., Ltd</h3>
-      <p>Janubiy Koreyadagi Coding Drone DIY uskunasini ishlab chiqaruvchi kompaniya. O‘zbekiston bozori uchun texnologiya transferi.</p>
+      <img src="img/mirzobek.webp" width="1200" height="676" loading="lazy" alt="Mirzobek Malikov">
+      <div>
+        <h3>Mirzobek Malikov</h3>
+        <p class="role">Asoschi va direktor</p>
+        <ul>
+          <li>Dron muhandisi: UAV boshqaruv tizimlari</li>
+          <li>TTPU, mexanika va aerokosmik muhandislik kafedrasi o‘qituvchisi</li>
+          <li>Janubiy Koreyada 5 yil dron tadqiqotchisi</li>
+        </ul>
+        <blockquote>Dronlar faqat o‘yinchoq emas, bu yoshlar uchun yangi imkoniyatlar, yangi kasblar va yorqin kelajakdir.</blockquote>
+      </div>
     </article>
     <article>
-      <div class="logo"><img src="img/turin.webp" width="640" height="181" loading="lazy" alt=""></div>
-      <p class="role">Institutsional hamkor</p>
-      <h3>Toshkent shahridagi Turin Politexnika Universiteti</h3>
-      <p>Joriy pilot dasturlar, talabalar almashinuvi va texnopark texnologik lokatsiyasiga ko‘maklashuv.</p>
+      <img class="akbar" src="img/akbar.webp" width="640" height="800" loading="lazy" alt="Akbar Juraev">
+      <div>
+        <h3>Akbar Juraev</h3>
+        <p class="role">Robototexnika va dasturiy ta’minot muhandisi</p>
+        <ul>
+          <li>Kompaniyaning dron bilan tekshirish ilovasini yaratgan</li>
+          <li>Har bir versiyani ochiq havodagi parvozlarda sinaydi</li>
+        </ul>
+      </div>
     </article>
+  </div>
+  <div class="with" id="hamkorlar">
+    <p><b>K-Robot Co., Ltd</b>Coding Drone DIY uskunasini ishlab chiqaruvchi Janubiy Koreya kompaniyasi. O‘zbekiston bozori uchun texnologiya transferi.</p>
+    <p><b>Toshkent shahridagi Turin Politexnika Universiteti</b>Joriy pilot dasturlar, talabalar almashinuvi va texnopark lokatsiyasiga ko‘maklashuv.</p>
+  </div>
+</section>
+
+<section class="band" id="savollar">
+  <div class="ask">
+    <h2>Savollar va javoblar</h2>
+    <div>
+      <details open><summary>Bu O‘zbekiston qonunchiligiga mosmi?</summary><p>Ha. Paket O‘zbekiston UAV qonunchiligiga mos. Xavfsizlik va qonunchilikka muvofiqlik o‘quv paketining bir qismi.</p></details>
+      <details><summary>O‘qituvchimiz dron bilan ishlamagan. Nima qilamiz?</summary><p>Paketga trenerlar uchun TOT dasturi va sertifikatlash kiradi. Dars rejalari ham tayyor.</p></details>
+      <details><summary>Dron buzilib qolsa-chi?</summary><p>Texnik xizmat paketga kiradi: uskunani muntazam ta’mirlash, konsultatsiya va doimiy qo‘llab-quvvatlash.</p></details>
+      <details><summary>Bitta paket nechta o‘quvchiga yetadi?</summary><p>Bitta paketda 11 ta dron bor: 10 tasi talabalarga, 1 tasi trenerga.</p></details>
+      <details><summary>O‘quvchilar qaysi tilda dasturlaydi?</summary><p>Boshlanishida Scratch bloklari, keyin Python.</p></details>
+      <details><summary>Dronning texnik xususiyatlari qanday?</summary><p>Og‘irligi 85 g, o‘lchami 162 × 162 mm, parvoz vaqti ~6 daqiqa. Batareya 3.7V 1000mAh LiPo. Sensorlar: optik oqim va lazer.</p></details>
+    </div>
   </div>
 </section>
 
 <section id="yangiliklar">
-  <div class="head">
-    <h2>Drone EduTrain <em>yangiliklari</em></h2>
-    <p>Loyiha, investitsiya va hamkorlikdagi so‘nggi voqealar.</p>
-  </div>
+  <h2>Yangiliklar</h2>
   <div class="duo">
     <a class="news" href="https://uzcombinator.uz/news/navbatdagi-investitsiyaga-tayyormisz" target="_blank" rel="noopener">
       <img src="img/yangilik-1.webp" width="540" height="720" loading="lazy" alt="">
@@ -241,28 +184,32 @@
 <section class="band" id="aloqa">
   <div class="contact">
     <div>
-      <h2>Muassasangizda dron ta’limini <em>boshlashga tayyormisiz?</em></h2>
-      <p>Maktabingiz, texnikumingiz, universitetingiz yoki STEM markazingiz haqida bizga xabar bering, biz siz bilan bog‘lanamiz.</p>
+      <h2>Muassasangiz uchun narx va taklif oling</h2>
+      <p>Formani to‘ldiring. Xabaringiz Telegram yoki emailda tayyor holda ochiladi, siz faqat yuborasiz.</p>
       <div class="person">
         <img src="img/mirzobek-portret.webp" width="960" height="1280" loading="lazy" alt="">
         <span><b>Mirzobek Malikov</b>Asoschi va direktor</span>
       </div>
       <ul class="lines">
-        <li><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Telefon<a href="tel:+998951903355">+998 95 190 33 55</a></span></li>
-        <li><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span>Email<a href="mailto:sales@drone-edutrain.uz">sales@drone-edutrain.uz</a></span></li>
-        <li><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Manzil<b>Toshkent, O‘zbekiston</b></span></li>
+        <li><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+998951903355">+998 95 190 33 55</a></li>
+        <li><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg><a href="https://t.me/MirzobekMalikov" target="_blank" rel="noopener">Telegram</a></li>
+        <li><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:sales@drone-edutrain.uz">sales@drone-edutrain.uz</a></li>
+        <li><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Toshkent, O‘zbekiston</span></li>
       </ul>
     </div>
     <form id="form" novalidate>
-      <label for="ism">To‘liq ism</label>
-      <input id="ism" type="text" autocomplete="name" placeholder="Ism Familiya" required aria-describedby="holat">
-      <label for="telefon">Telefon raqami</label>
-      <input id="telefon" type="tel" autocomplete="tel" placeholder="+998" required aria-describedby="holat">
+      <div class="pair">
+        <p><label for="ism">To‘liq ism</label><input id="ism" type="text" autocomplete="name" placeholder="Ism Familiya" required aria-describedby="holat"></p>
+        <p><label for="telefon">Telefon raqami</label><input id="telefon" type="tel" autocomplete="tel" placeholder="+998" required aria-describedby="holat"></p>
+      </div>
       <label for="muassasa">Muassasa nomi</label>
       <input id="muassasa" type="text" autocomplete="organization" placeholder="Maktab / texnikum / universitet">
       <label for="xabar">Xabar</label>
-      <textarea id="xabar" rows="4" placeholder="Savolingiz yoki so‘rovingizni yozing"></textarea>
-      <button class="btn main" type="submit">Xabar yuborish</button>
+      <textarea id="xabar" rows="3" placeholder="Savolingiz yoki so‘rovingizni yozing"></textarea>
+      <div class="send">
+        <button class="btn main" type="submit" value="telegram">Telegramda ochish</button>
+        <button class="btn quiet" type="submit" value="email">Emailda ochish</button>
+      </div>
       <p id="holat" role="status"></p>
     </form>
   </div>
@@ -280,7 +227,8 @@
       <ul>
         <li><a href="#hero">Bosh sahifa</a></li>
         <li><a href="#paketlar">Paketlar</a></li>
-        <li><a href="#asoschi">Biz haqimizda</a></li>
+        <li><a href="#jamoa">Biz haqimizda</a></li>
+        <li><a href="#savollar">Savollar</a></li>
         <li><a href="#aloqa">Aloqa</a></li>
       </ul>
     </div>
@@ -308,6 +256,11 @@
   <p class="note">Bu yangi sayt uchun dizayn taklifi. Amaldagi sayt: <a href="https://drone-edutrain.uz/" target="_blank" rel="noopener">drone-edutrain.uz</a>. Video hamda sinf rasmlaridagi o‘quvchilar va o‘qituvchi sun’iy intellekt yordamida yaratilgan. Noutbuk ekranida: <a href="https://scratch.mit.edu/" target="_blank" rel="noopener">Scratch</a> muharriri.</p>
 </footer>
 
-<script src="site.js?v=11"></script>
+<div class="dock glass" id="dock">
+  <a class="btn" href="tel:+998951903355"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Qo‘ng‘iroq</a>
+  <a class="btn main" href="#aloqa">Taklif olish</a>
+</div>
+
+<script src="site.js?v=21"></script>
 </body>
 </html>
